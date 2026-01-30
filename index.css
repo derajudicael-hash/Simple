@@ -1,0 +1,52 @@
+
+.app-container {
+  border: 4px solid black;  
+  padding: 20px;
+  margin: 20px auto;        
+  max-width: 800px;
+  border-radius: 10px;
+  background-color: #827575;
+}
+
+.user img {
+  display: flex;
+  margin: 0 auto;
+  width: 300px;  
+}
+.user .titre{
+  text-align: center;
+
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.lettre {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+
+
+.mots {
+  padding-right: 25px;
+  margin-left: 320px;
+}
+
+.group::after {
+  content: "}";
+  font-size: 90px;
+  position: absolute;
+  left: 400px;
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.label {
+  padding: 50;
+  font-weight: bold;
+}
